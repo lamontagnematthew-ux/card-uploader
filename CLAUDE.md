@@ -18,7 +18,8 @@ Explain things to Matt **simply, in short numbered steps**. He is busy (works at
 
 ## 1. Pricing
 - **Pokémon:** TCGplayer **market price** is the source. Price at 100% of market for the card's actual condition.
-- **Sports cards:** median of recent eBay **sold** comps (raw, no lots, no graded).
+- **Sports cards, Topps, Japanese and vintage:** use **eBay Terapeak** (Seller Hub → Research → Sold, last 90 days: `https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=<q>&dayRange=90&tabName=SOLD`). Count only sales of the exact version (same card number, parallel/color, serial, raw vs graded). Plain eBay sold searches mix versions and get rate-limited, so never auto-reprice from them (Matt, Nov 29, 2026).
+- **Before cutting any price**, double-check with a second source and use the higher of TCG same-condition sales and exact-version sold comps. Matt doesn't want cards sold cheaper than they should be.
 - Always **round UP to a price ending in 9** (3.51 → 3.59). **Floor $1.79**: never list below it.
 - A card unsold for 20 days may drop to 95% of market (still rounded up to 9, never below $1.79).
 - Played/damaged cards are priced off TCGplayer's price for that condition. Don't flag played vintage or McDonald's promos as "underpriced".
