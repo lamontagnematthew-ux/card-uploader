@@ -7,11 +7,10 @@ PROMPT = ("This is a photo of one Pokemon trading card. Read ONLY what is printe
           "card_type (Pokémon, Trainer or Energy), stage (Basic, Stage 1, Stage 2, or empty for Trainers/VSTAR etc. as printed), "
           "hp (number only, empty for Trainers), illustrator (text after 'Illus.'), is_back (true if this is the card back). "
           "Use empty string for anything you cannot read clearly. Never guess.")
-def ask(img):
+def ask(img, prompt=None, extra=()):
     body = {"model": os.environ.get("VISION_MODEL", "gemini-flash-latest"),
             "messages": [{"role": "user", "content": [
-                {"type": "text", "text": PROMPT},
-                {"type": "image_url", "image_url": {"url": "data:image/jpeg;base64," + base64.b64encode(img).decode()}}]}],
+                {"type": "text", "text": prompt or PROMPT}] + [{"type": "image_url", "image_url": {"url": "data:image/jpeg;base64," + base64.b64encode(b).decode()}} for b in (img,) + tuple(extra)]}],
             "response_format": {"type": "json_object"}}
     req = urllib.request.Request(API, data=json.dumps(body).encode(),
         headers={"Authorization": "Bearer " + KEY, "Content-Type": "application/json"})
@@ -23,8 +22,9 @@ for f in sys.argv[1:]:
         res = {"id": job["id"]}
         for attempt in range(4):
             try:
-                img = urllib.request.urlopen(urllib.request.Request(job["url"], headers={"User-Agent": "Mozilla/5.0"}), timeout=60).read()
-                res.update(ask(img)); break
+                get = lambda u: urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0"}), timeout=60).read()
+                urls = job.get("urls") or [job["url"]]
+                res.update(ask(get(urls[0]), job.get("prompt"), [get(u) for u in urls[1:]])); break
             except urllib.error.HTTPError as e:
                 res["error"] = f"{e.code}"; time.sleep(15 * (attempt + 1))
             except Exception as e:
