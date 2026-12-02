@@ -1,0 +1,10 @@
+[
+ {
+  "id": "351898",
+  "error": "429 b'[{\\n  \"error\": {\\n    \"code\": 429,\\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/d'"
+ },
+ {
+  "id": "351900",
+  "error": "429 b'[{\\n  \"error\": {\\n    \"code\": 429,\\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/d'"
+ }
+]
