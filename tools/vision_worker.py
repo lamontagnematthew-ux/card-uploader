@@ -26,12 +26,12 @@ for f in sys.argv[1:]:
                 urls = job.get("urls") or [job["url"]]
                 res.update(ask(get(urls[0]), job.get("prompt"), [get(u) for u in urls[1:]])); break
             except urllib.error.HTTPError as e:
-                res["error"] = f"{e.code}"; time.sleep(15 * (attempt + 1))
+                res["error"] = f"{e.code} {e.read()[:200]}"; print(res, flush=True); time.sleep(15 * (attempt + 1))
             except Exception as e:
                 res["error"] = str(e)[:120]; time.sleep(10)
         else:
             pass
         if "name" in res: res.pop("error", None)
-        out.append(res); print(res); time.sleep(5)
+        out.append(res); print(res, flush=True); time.sleep(5)
     dest = pathlib.Path("results") / (pathlib.Path(f).stem + ".json")
     dest.write_text(json.dumps(out, indent=1, ensure_ascii=False))
