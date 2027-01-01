@@ -1,0 +1,30 @@
+# Copies Matt's own eBay listing photos into backup/photos (approved by Matt Jan 1, 2027).
+name: Photo backup
+on:
+  push:
+    paths: ["backup/photo-list-*.txt"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  copy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download photos
+        run: |
+          mkdir -p backup/photos
+          cat backup/photo-list-*.txt | while read -r name url; do
+            case "$url" in https://i.ebayimg.com/images/g/*) ;; *) echo "skip $name"; continue;; esac
+            out="backup/photos/$name.jpg"
+            [ -s "$out" ] && continue
+            curl -sSf --retry 3 --max-time 60 -o "$out" "$url" || { rm -f "$out"; echo "FAILED $name"; }
+            sleep 0.2
+          done
+          for f in backup/photos/*.jpg; do file -b "$f" | grep -qiE 'image' || { echo "NOT AN IMAGE $f"; rm -f "$f"; }; done
+          ls backup/photos | wc -l | tee backup/photo-count.txt
+      - name: Save to repo
+        run: |
+          git config user.name "photo-backup"; git config user.email "actions@github.com"
+          git add backup && git commit -m "Photo backup" && git pull --rebase && git push
