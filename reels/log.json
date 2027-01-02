@@ -1,9 +1,101 @@
-{"scheduled":[
-{"when":"2027-01-02 12:00","key":"k1","style":"keep","what":"ep1 dragonite"},{"when":"2027-01-02 15:00","key":"nwork","style":"badge","what":"coworkers: snorlax electrode machamp magneton"},{"when":"2027-01-02 18:00","key":"blur","style":"old","what":"name that card"},
-{"when":"2027-01-03 12:00","key":"k2","style":"keep","what":"ep2 snorlax"},{"when":"2027-01-03 15:00","key":"nfine","style":"fine","what":"kabutops parasect mewtwo"},{"when":"2027-01-03 18:00","key":"disrespect","style":"old","what":"most disrespected"},
-{"when":"2027-01-04 12:00","key":"k3","style":"keep","what":"ep3 alakazam"},{"when":"2027-01-04 15:00","key":"nhilo","style":"hilo","what":"hitmonchan chansey magneton moltres"},{"when":"2027-01-04 18:00","key":"rate","style":"old","what":"rate this art"},
-{"when":"2027-01-05 12:00","key":"k4","style":"keep","what":"ep4 gyarados"},{"when":"2027-01-05 15:00","key":"nrank","style":"rank","what":"lapras gyarados electrode raichu wigglytuff"},
-{"when":"2027-01-06 12:00","key":"k5","style":"keep","what":"ep5 zapdos"}],
-"next_keep_episode":7,
-"views":{"2027-01-01":"first ten reels, 25 min in: true or false 688, all others 50-113"},
-"notes":["True or false was the clear winner of the first ten"]}
+{
+ "scheduled": [
+  {
+   "when": "2027-01-02 12:00",
+   "key": "k1",
+   "style": "keep",
+   "what": "ep1 dragonite"
+  },
+  {
+   "when": "2027-01-02 15:00",
+   "key": "nwork",
+   "style": "badge",
+   "what": "coworkers: snorlax electrode machamp magneton"
+  },
+  {
+   "when": "2027-01-02 18:00",
+   "key": "blur",
+   "style": "old",
+   "what": "name that card"
+  },
+  {
+   "when": "2027-01-03 12:00",
+   "key": "k2",
+   "style": "keep",
+   "what": "ep2 snorlax"
+  },
+  {
+   "when": "2027-01-03 15:00",
+   "key": "nfine",
+   "style": "fine",
+   "what": "kabutops parasect mewtwo"
+  },
+  {
+   "when": "2027-01-03 18:00",
+   "key": "disrespect",
+   "style": "old",
+   "what": "most disrespected"
+  },
+  {
+   "when": "2027-01-04 12:00",
+   "key": "k3",
+   "style": "keep",
+   "what": "ep3 alakazam"
+  },
+  {
+   "when": "2027-01-04 15:00",
+   "key": "nhilo",
+   "style": "hilo",
+   "what": "hitmonchan chansey magneton moltres"
+  },
+  {
+   "when": "2027-01-04 18:00",
+   "key": "rate",
+   "style": "old",
+   "what": "rate this art"
+  },
+  {
+   "when": "2027-01-05 12:00",
+   "key": "k4",
+   "style": "keep",
+   "what": "ep4 gyarados"
+  },
+  {
+   "when": "2027-01-05 15:00",
+   "key": "nrank",
+   "style": "rank",
+   "what": "lapras gyarados electrode raichu wigglytuff"
+  },
+  {
+   "when": "2027-01-06 12:00",
+   "key": "k5",
+   "style": "keep",
+   "what": "ep5 zapdos"
+  },
+  {
+   "when": "2027-01-05 18:00",
+   "key": "d0105-tf",
+   "style": "tf",
+   "what": "snorlax moltres poliwrath mewtwo"
+  },
+  {
+   "when": "2027-01-06 15:00",
+   "key": "d0106-roommates",
+   "style": "badge",
+   "what": "roommates: gyarados hypno lapras wigglytuff"
+  },
+  {
+   "when": "2027-01-06 18:00",
+   "key": "d0106-keep6",
+   "style": "keep",
+   "what": "ep6 jolteon"
+  }
+ ],
+ "next_keep_episode": 7,
+ "views": {
+  "2027-01-01": "first ten reels, 25 min in: true or false 688, all others 50-113"
+ },
+ "notes": [
+  "True or false was the clear winner of the first ten"
+ ]
+}
