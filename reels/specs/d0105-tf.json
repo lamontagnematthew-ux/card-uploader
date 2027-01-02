@@ -17,8 +17,8 @@
   {
    "card": "moltres-12-62-fossil-b1",
    "bg": "sunset1",
-   "claim": "Moltres weighs less than you think: under 100 pounds",
-   "say": "Moltres weighs under a hundred pounds.",
+   "claim": "This bird weighs under 100 pounds",
+   "say": "This bird weighs under a hundred pounds.",
    "answer": false,
    "answer_say": "False. That is one heavy bird.",
    "fact": "132 pounds"
@@ -26,8 +26,8 @@
   {
    "card": "poliwrath-13-102-base-set-a8",
    "bg": "venice0",
-   "claim": "Poliwrath can outswim the best humans",
-   "say": "Poliwrath can outswim the best humans.",
+   "claim": "He swims faster than any human",
+   "say": "He swims faster than the best human swimmers.",
    "answer": true,
    "answer_say": "True. He does the breaststroke.",
    "fact": "front crawl and breaststroke"

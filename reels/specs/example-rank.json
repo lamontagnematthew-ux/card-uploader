@@ -1,0 +1,51 @@
+{
+ "key": "example-rank",
+ "style": "rank",
+ "beat": "bouncing",
+ "hook": [
+  "blind ranking",
+  "no take backs"
+ ],
+ "hook_say": "Blind ranking old holos. No take backs.",
+ "colors": [
+  "#2b3a67",
+  "#0c1022"
+ ],
+ "cards": [
+  {
+   "card": "lapras-10-62-fossil-a4",
+   "name": "lapras",
+   "slot": 3,
+   "say": "Lapras. I'm going with three."
+  },
+  {
+   "card": "gyarados-6-102-base-set-a1",
+   "name": "gyarados",
+   "slot": 2,
+   "say": "Gyarados. Easy. Number two."
+  },
+  {
+   "card": "electrode-2-64-jungle-a3",
+   "name": "electrode",
+   "slot": 5,
+   "say": "Electrode. Sorry buddy. Number five."
+  },
+  {
+   "card": "raichu-14-62-fossil-a13",
+   "name": "raichu",
+   "slot": 4,
+   "say": "Raichu. I guess that's four."
+  },
+  {
+   "card": "wigglytuff-19-130-base-set-2-a1",
+   "name": "wigglytuff",
+   "slot": 1,
+   "say": "Oh, no. Wigglytuff, is number one."
+  }
+ ],
+ "end": [
+  "fix my list",
+  "in the comments"
+ ],
+ "end_say": "Fix my list in the comments."
+}

@@ -1,0 +1,42 @@
+{
+ "key": "example-hilo",
+ "style": "hilo",
+ "beat": "make-money",
+ "colors": [
+  "#d7263d",
+  "#1b4dd8",
+  "#6a1fc2",
+  "#0b8a4a"
+ ],
+ "cards": [
+  {
+   "card": "hitmonchan-7-102-base-set-a1",
+   "name": "hitmonchan",
+   "price": "$29.69"
+  },
+  {
+   "card": "chansey-3-102-base-set-a3",
+   "name": "chansey",
+   "price": "$46.09"
+  },
+  {
+   "card": "magneton-9-102-base-set-a3",
+   "name": "magneton",
+   "price": "$30.89"
+  },
+  {
+   "card": "moltres-12-62-fossil-b1",
+   "name": "moltres",
+   "price": "$31.59"
+  }
+ ],
+ "says": [
+  "Higher or lower. Let's play.",
+  "Hitmonchan is listed at thirty bucks.",
+  "Chansey. Higher or lower?",
+  "Higher. Forty six bucks.",
+  "Magneton. Higher or lower?",
+  "Lower. Thirty one.",
+  "Last one. Moltres. Higher or lower? Comment it."
+ ]
+}

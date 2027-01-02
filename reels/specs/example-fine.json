@@ -1,0 +1,32 @@
+{
+ "key": "example-fine",
+ "style": "fine",
+ "beat": "beat-thee",
+ "hook": [
+  "nobody read",
+  "the fine print"
+ ],
+ "hook_say": "Nobody read the fine print on these cards.",
+ "cards": [
+  {
+   "card": "kabutops-9-62-fossil-a6",
+   "text": "drains the body fluids",
+   "say": "Here's Kabutops. It drains the body fluids."
+  },
+  {
+   "card": "parasect-41-64-jungle-a13",
+   "text": "the mushroom took over",
+   "say": "Parasect. The mushroom has taken over the bug."
+  },
+  {
+   "card": "mewtwo-10-102-base-set-a7",
+   "text": "horrific experiments",
+   "say": "Mewtwo. Years of horrific experiments."
+  }
+ ],
+ "end": [
+  "sold to kids",
+  "which one is worst?"
+ ],
+ "end_say": "And they sold these to kids. So, which one is the worst?"
+}
