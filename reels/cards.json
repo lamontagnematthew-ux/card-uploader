@@ -1,0 +1,564 @@
+{
+ "brocks-geodude-66-132-gym-heroes-a13": {
+  "name": "brocks geodude",
+  "number": "66/132",
+  "set": "gym heroes",
+  "group": "A13",
+  "price": "$1.79",
+  "item": "920289762975",
+  "title": "Brock's Geodude 66/132 Common Gym Heroes Unlimited 2000 Pokemon Vintage WOTC NM"
+ },
+ "diglett-71-130-base-set-2-a13": {
+  "name": "diglett",
+  "number": "71/130",
+  "set": "base set 2",
+  "group": "A13",
+  "price": "$1.79",
+  "item": "920289762974",
+  "title": "Diglett 71/130 Common Base Set 2 Unlimited 2000 Pokemon TCG Vintage WOTC NM"
+ },
+ "eevee-51-64-jungle-a13": {
+  "name": "eevee",
+  "number": "51/64",
+  "set": "jungle",
+  "group": "A13",
+  "price": "$2.99",
+  "item": "920289750621",
+  "title": "Eevee 51/64 Common Jungle Unlimited 1999 Pokemon TCG Vintage WOTC NM"
+ },
+ "erikas-bellsprout-76-132-gym-heroes-a13": {
+  "name": "erikas bellsprout",
+  "number": "76/132",
+  "set": "gym heroes",
+  "group": "A13"
+ },
+ "hoppip-55-75-neo-discovery-a13": {
+  "name": "hoppip",
+  "number": "55/75",
+  "set": "neo discovery",
+  "group": "A13",
+  "price": "$1.79",
+  "item": "920289750628",
+  "title": "Hoppip 55/75 Common Neo Discovery Unlimited 2001 Pokemon TCG Vintage WOTC NM"
+ },
+ "maintenance-83-102-base-set-a13": {
+  "name": "maintenance",
+  "number": "83/102",
+  "set": "base set",
+  "group": "A13",
+  "price": "$3.99",
+  "item": "920289762970",
+  "title": "Maintenance 83/102 Uncommon Base Set Unlimited 1999 Pokemon TCG Vintage WOTC NM"
+ },
+ "metapod-81-130-base-set-2-a13": {
+  "name": "metapod",
+  "number": "81/130",
+  "set": "base set 2",
+  "group": "A13"
+ },
+ "mistys-psyduck-90-132-gym-challenge-a13": {
+  "name": "mistys psyduck",
+  "number": "90/132",
+  "set": "gym challenge",
+  "group": "A13"
+ },
+ "nidoran-f-57-64-jungle-a13": {
+  "name": "nidoran f",
+  "number": "57/64",
+  "set": "jungle",
+  "group": "A13",
+  "price": "$1.79",
+  "item": "920289762971",
+  "title": "Nidoran F 57/64 Common Jungle Unlimited 1999 Pokemon Vintage WOTC Card NM"
+ },
+ "onix-56-102-base-set-a13": {
+  "name": "onix",
+  "number": "56/102",
+  "set": "base set",
+  "group": "A13"
+ },
+ "paras-59-64-jungle-a13": {
+  "name": "paras",
+  "number": "59/64",
+  "set": "jungle",
+  "group": "A13"
+ },
+ "parasect-41-64-jungle-a13": {
+  "name": "parasect",
+  "number": "41/64",
+  "set": "jungle",
+  "group": "A13"
+ },
+ "poke-ball-64-64-jungle-a13": {
+  "name": "poke ball",
+  "number": "64/64",
+  "set": "jungle",
+  "group": "A13",
+  "price": "$1.79",
+  "item": "920289762973",
+  "title": "Poke Ball 64/64 Common Jungle Unlimited 1999 Pokemon Vintage WOTC Card NM"
+ },
+ "rapidash-44-64-jungle-a13": {
+  "name": "rapidash",
+  "number": "44/64",
+  "set": "jungle",
+  "group": "A13"
+ },
+ "ruin-wall-74-75-neo-discovery-a13": {
+  "name": "ruin wall",
+  "number": "74/75",
+  "set": "neo discovery",
+  "group": "A13",
+  "price": "$1.79",
+  "item": "920289762969",
+  "title": "Ruin Wall 74/75 Uncommon Neo Discovery Unlimited 2001 Pokemon Vintage WOTC NM"
+ },
+ "sleep-79-82-team-rocket-a13": {
+  "name": "sleep",
+  "number": "79/82",
+  "set": "team rocket",
+  "group": "A13"
+ },
+ "spearow-62-64-jungle-a13": {
+  "name": "spearow",
+  "number": "62/64",
+  "set": "jungle",
+  "group": "A13",
+  "price": "$1.79",
+  "item": "920289750624",
+  "title": "Spearow 62/64 Common Jungle Unlimited 1999 Pokemon Vintage WOTC Card NM"
+ },
+ "venonat-63-64-jungle-a13": {
+  "name": "venonat",
+  "number": "63/64",
+  "set": "jungle",
+  "group": "A13",
+  "price": "$1.79",
+  "item": "920289750626",
+  "title": "Venonat 63/64 Common Jungle Unlimited 1999 Pokemon Vintage WOTC Card NM"
+ },
+ "chansey-3-130-base-set-2-a13": {
+  "name": "chansey",
+  "number": "3/130",
+  "set": "base set 2",
+  "group": "A13",
+  "price": "$16.39",
+  "item": "920313143854",
+  "title": "Chansey 3/130 Swirl Holo Rare Base Set 2 2000 Pokemon TCG Vintage WOTC LP",
+  "angles": true
+ },
+ "gyarados-6-102-base-set-a13": {
+  "name": "gyarados",
+  "number": "6/102",
+  "set": "base set",
+  "group": "A13",
+  "price": "$24.89",
+  "item": "920313143857",
+  "title": "Gyarados 6/102 Holo Rare Base Set Unlimited 1999 Pokemon Vintage WOTC Card LP",
+  "angles": true
+ },
+ "kangaskhan-5-64-jungle-a13": {
+  "name": "kangaskhan",
+  "number": "5/64",
+  "set": "jungle",
+  "group": "A13",
+  "angles": true
+ },
+ "raichu-14-62-fossil-a13": {
+  "name": "raichu",
+  "number": "14/62",
+  "set": "fossil",
+  "group": "A13",
+  "price": "$19.59",
+  "item": "920313143860",
+  "title": "Raichu 14/62 Holo Rare Fossil Unlimited 1999 Pokemon TCG Vintage WOTC MP",
+  "angles": true
+ },
+ "alakazam-1-130-base-set-2-a1": {
+  "name": "alakazam",
+  "number": "1/130",
+  "set": "base set 2",
+  "group": "A1",
+  "price": "$58.19",
+  "item": "920312723495",
+  "title": "Alakazam 1/130 Holo Rare Base Set 2 2000 Pokemon TCG Vintage WOTC NM",
+  "angles": true
+ },
+ "gyarados-6-102-base-set-a1": {
+  "name": "gyarados",
+  "number": "6/102",
+  "set": "base set",
+  "group": "A1",
+  "price": "$55.19",
+  "item": "920312723493",
+  "title": "Gyarados 6/102 Holo Rare Base Set Unlimited 1999 Pokemon TCG Vintage WOTC NM",
+  "angles": true
+ },
+ "hitmonchan-7-102-base-set-a1": {
+  "name": "hitmonchan",
+  "number": "7/102",
+  "set": "base set",
+  "group": "A1",
+  "price": "$29.69",
+  "item": "920312712656",
+  "title": "Hitmonchan 7/102 Holo Rare Base Set Unlimited 1999 Pokemon TCG Vintage WOTC NM"
+ },
+ "machamp-8-102-base-set-1st-edition-a1": {
+  "name": "machamp",
+  "number": "8/102",
+  "set": "base set 1st edition",
+  "group": "A1",
+  "angles": true
+ },
+ "wigglytuff-19-130-base-set-2-a1": {
+  "name": "wigglytuff",
+  "number": "19/130",
+  "set": "base set 2",
+  "group": "A1",
+  "price": "$19.99",
+  "item": "920312712655",
+  "title": "Wigglytuff 19/130 Holo Rare Base Set 2 2000 Pokemon TCG Vintage WOTC NM"
+ },
+ "mewtwo-10-102-base-set-a2": {
+  "name": "mewtwo",
+  "number": "10/102",
+  "set": "base set",
+  "group": "A2",
+  "angles": true
+ },
+ "poliwrath-15-130-base-set-2-a2": {
+  "name": "poliwrath",
+  "number": "15/130",
+  "set": "base set 2",
+  "group": "A2",
+  "price": "$19.99",
+  "item": "920312784501",
+  "title": "Poliwrath 15/130 Holo Rare Base Set 2 2000 Pokemon TCG Vintage WOTC NM",
+  "angles": true
+ },
+ "venomoth-13-64-jungle-a2": {
+  "name": "venomoth",
+  "number": "13/64",
+  "set": "jungle",
+  "group": "A2",
+  "price": "$18.69",
+  "item": "920312784503",
+  "title": "Venomoth 13/64 Holo Rare Jungle Unlimited 1999 Pokemon TCG Vintage WOTC LP",
+  "angles": true
+ },
+ "wigglytuff-19-130-base-set-2-a2": {
+  "name": "wigglytuff",
+  "number": "19/130",
+  "set": "base set 2",
+  "group": "A2",
+  "angles": true
+ },
+ "chansey-3-102-base-set-a3": {
+  "name": "chansey",
+  "number": "3/102",
+  "set": "base set",
+  "group": "A3",
+  "price": "$46.09",
+  "item": "920312801452",
+  "title": "Chansey 3/102 Holo Rare Base Set Unlimited 1999 Pokemon TCG Vintage WOTC NM",
+  "angles": true
+ },
+ "electrode-2-64-jungle-a3": {
+  "name": "electrode",
+  "number": "2/64",
+  "set": "jungle",
+  "group": "A3",
+  "price": "$16.49",
+  "item": "920312801462",
+  "title": "Electrode 2/64 Holo Rare Jungle Unlimited 1999 Pokemon TCG Vintage WOTC LP",
+  "angles": true
+ },
+ "magneton-9-102-base-set-a3": {
+  "name": "magneton",
+  "number": "9/102",
+  "set": "base set",
+  "group": "A3",
+  "price": "$30.89",
+  "item": "920312801461",
+  "title": "Magneton 9/102 Holo Rare Base Set Unlimited 1999 Pokemon TCG Vintage WOTC NM",
+  "angles": true
+ },
+ "zapdos-15-62-fossil-a3": {
+  "name": "zapdos",
+  "number": "15/62",
+  "set": "fossil",
+  "group": "A3",
+  "angles": true
+ },
+ "gyarados-6-102-base-set-a4": {
+  "name": "gyarados",
+  "number": "6/102",
+  "set": "base set",
+  "group": "A4",
+  "price": "$24.89",
+  "item": "920312857422",
+  "title": "Gyarados 6/102 Holo Rare Base Set Unlimited 1999 Pokemon TCG Vintage WOTC LP",
+  "angles": true
+ },
+ "lapras-10-62-fossil-a4": {
+  "name": "lapras",
+  "number": "10/62",
+  "set": "fossil",
+  "group": "A4",
+  "price": "$15.19",
+  "item": "920312857421",
+  "title": "Lapras 10/62 Holo Rare Fossil Unlimited 1999 Pokemon TCG Vintage WOTC LP",
+  "angles": true
+ },
+ "wigglytuff-19-130-base-set-2-a4": {
+  "name": "wigglytuff",
+  "number": "19/130",
+  "set": "base set 2",
+  "group": "A4",
+  "price": "$13.89",
+  "item": "920312857419",
+  "title": "Wigglytuff 19/130 Holo Rare Base Set 2 2000 Pokemon TCG Vintage WOTC LP",
+  "angles": true
+ },
+ "zapdos-15-62-fossil-a4": {
+  "name": "zapdos",
+  "number": "15/62",
+  "set": "fossil",
+  "group": "A4",
+  "price": "$42.09",
+  "item": "920312857420",
+  "title": "Zapdos 15/62 Holo Rare Fossil Unlimited 1999 Pokemon TCG Vintage WOTC NM",
+  "angles": true
+ },
+ "aerodactyl-1-62-fossil-a6": {
+  "name": "aerodactyl",
+  "number": "1/62",
+  "set": "fossil",
+  "group": "A6",
+  "price": "$18.09",
+  "item": "920313011835",
+  "title": "Aerodactyl 1/62 Holo Rare Fossil Unlimited 1999 Pokemon TCG Vintage WOTC MP",
+  "angles": true
+ },
+ "hypno-8-62-fossil-a6": {
+  "name": "hypno",
+  "number": "8/62",
+  "set": "fossil",
+  "group": "A6",
+  "angles": true
+ },
+ "jolteon-14-110-legendary-collection-a6": {
+  "name": "jolteon",
+  "number": "14/110",
+  "set": "legendary collection",
+  "group": "A6",
+  "price": "$39.79",
+  "item": "920313011834",
+  "title": "Jolteon 14/110 Holo Rare Legendary Collection 2002 Pokemon TCG Vintage WOTC MP",
+  "angles": true
+ },
+ "kabutops-9-62-fossil-a6": {
+  "name": "kabutops",
+  "number": "9/62",
+  "set": "fossil",
+  "group": "A6",
+  "price": "$15.69",
+  "item": "920313011832",
+  "title": "Kabutops 9/62 Holo Rare Fossil Unlimited 1999 Pokemon TCG Vintage WOTC MP",
+  "angles": true
+ },
+ "dark-arbok-2-82-team-rocket-a7": {
+  "name": "dark arbok",
+  "number": "2/82",
+  "set": "team rocket",
+  "group": "A7",
+  "price": "$12.49",
+  "item": "920313042752",
+  "title": "Dark Arbok 2/82 Holo Team Rocket 1999-23000 Date Error Unlimited Pokemon TCG MP",
+  "angles": true
+ },
+ "hitmonchan-8-130-base-set-2-a7": {
+  "name": "hitmonchan",
+  "number": "8/130",
+  "set": "base set 2",
+  "group": "A7",
+  "price": "$15.19",
+  "item": "920313042751",
+  "title": "Hitmonchan 8/130 Holo Rare Base Set 2 2000 Pokemon TCG Vintage WOTC LP",
+  "angles": true
+ },
+ "kabutops-9-62-fossil-a7": {
+  "name": "kabutops",
+  "number": "9/62",
+  "set": "fossil",
+  "group": "A7",
+  "angles": true
+ },
+ "mewtwo-10-102-base-set-a7": {
+  "name": "mewtwo",
+  "number": "10/102",
+  "set": "base set",
+  "group": "A7",
+  "price": "$40.19",
+  "item": "920313042749",
+  "title": "Mewtwo 10/102 Holo Rare Base Set Unlimited 1999 Pokemon TCG Vintage WOTC LP",
+  "angles": true
+ },
+ "magneton-9-102-base-set-a8": {
+  "name": "magneton",
+  "number": "9/102",
+  "set": "base set",
+  "group": "A8",
+  "price": "$10.59",
+  "item": "920313070379",
+  "title": "Magneton 9/102 Holo Rare Base Set Unlimited 1999 Pokemon Vintage WOTC MP",
+  "angles": true
+ },
+ "nidoking-11-102-base-set-a8": {
+  "name": "nidoking",
+  "number": "11/102",
+  "set": "base set",
+  "group": "A8",
+  "price": "$24.29",
+  "item": "920313070377",
+  "title": "Nidoking 11/102 Holo Rare Base Set Unlimited 1999 Pokemon Vintage WOTC LP",
+  "angles": true
+ },
+ "poliwrath-13-102-base-set-a8": {
+  "name": "poliwrath",
+  "number": "13/102",
+  "set": "base set",
+  "group": "A8",
+  "price": "$10.19",
+  "item": "920313070381",
+  "title": "Poliwrath 13/102 Holo Rare Base Set Unlimited 1999 Pokemon Vintage WOTC HP",
+  "angles": true
+ },
+ "zapdos-15-62-fossil-a8": {
+  "name": "zapdos",
+  "number": "15/62",
+  "set": "fossil",
+  "group": "A8",
+  "price": "$42.09",
+  "item": "920313070375",
+  "title": "Zapdos 15/62 Holo Rare Fossil Unlimited 1999 Pokemon Vintage WOTC Card NM",
+  "angles": true
+ },
+ "clefairy-6-130-base-set-2-a9": {
+  "name": "clefairy",
+  "number": "6/130",
+  "set": "base set 2",
+  "group": "A9",
+  "price": "$19.99",
+  "item": "920313104086",
+  "title": "Clefairy 6/130 Swirl Holo Rare Base Set 2 2000 Pokemon TCG Vintage WOTC LP",
+  "angles": true
+ },
+ "kangaskhan-5-64-jungle-a9": {
+  "name": "kangaskhan",
+  "number": "5/64",
+  "set": "jungle",
+  "group": "A9",
+  "angles": true
+ },
+ "lapras-10-62-fossil-a9": {
+  "name": "lapras",
+  "number": "10/62",
+  "set": "fossil",
+  "group": "A9",
+  "price": "$12.29",
+  "item": "920313104087",
+  "title": "Lapras 10/62 Holo Rare Fossil Unlimited 1999 Pokemon TCG Vintage WOTC MP",
+  "angles": true
+ },
+ "snorlax-11-64-jungle-a9": {
+  "name": "snorlax",
+  "number": "11/64",
+  "set": "jungle",
+  "group": "A9",
+  "price": "$92.59",
+  "item": "920313122902",
+  "title": "Snorlax 11/64 Holo Rare Jungle Unlimited 1999 Pokemon TCG Vintage WOTC LP",
+  "angles": true
+ },
+ "chansey-3-102-base-set-b1": {
+  "name": "chansey",
+  "number": "3/102",
+  "set": "base set",
+  "group": "B1",
+  "angles": true
+ },
+ "moltres-12-62-fossil-b1": {
+  "name": "moltres",
+  "number": "12/62",
+  "set": "fossil",
+  "group": "B1",
+  "price": "$31.59",
+  "item": "920313192614",
+  "title": "Moltres 12/62 Holo Rare Fossil Unlimited 1999 Pokemon TCG Vintage WOTC MP",
+  "angles": true
+ },
+ "snorlax-27-64-jungle-b1": {
+  "name": "snorlax",
+  "number": "27/64",
+  "set": "jungle",
+  "group": "B1"
+ },
+ "wigglytuff-19-130-base-set-2-b1": {
+  "name": "wigglytuff",
+  "number": "19/130",
+  "set": "base set 2",
+  "group": "B1",
+  "price": "$13.79",
+  "item": "920313192612",
+  "title": "Wigglytuff 19/130 Holo Rare Base Set 2 2000 Pokemon Vintage WOTC Card LP",
+  "angles": true
+ },
+ "clefairy-6-130-base-set-2-b2": {
+  "name": "clefairy",
+  "number": "6/130",
+  "set": "base set 2",
+  "group": "B2",
+  "price": "$31.39",
+  "item": "920313220945",
+  "title": "Clefairy 6/130 Holo Rare Base Set 2 2000 Pokemon TCG Vintage WOTC NM",
+  "angles": true
+ },
+ "dragonite-4-62-fossil-b2": {
+  "name": "dragonite",
+  "number": "4/62",
+  "set": "fossil",
+  "group": "B2",
+  "price": "$109.99",
+  "item": "920313253208",
+  "title": "Dragonite 4/62 Holo Rare Fossil Unlimited 1999 Pokemon TCG Vintage WOTC LP",
+  "angles": true
+ },
+ "hitmonchan-7-102-base-set-b2": {
+  "name": "hitmonchan",
+  "number": "7/102",
+  "set": "base set",
+  "group": "B2",
+  "angles": true
+ },
+ "lapras-10-62-fossil-b2": {
+  "name": "lapras",
+  "number": "10/62",
+  "set": "fossil",
+  "group": "B2",
+  "price": "$15.19",
+  "item": "920313220944",
+  "title": "Lapras 10/62 Holo Rare Fossil Unlimited 1999 Pokemon Vintage WOTC Card LP",
+  "angles": true
+ },
+ "mewtwo-10-102-base-set-b2": {
+  "name": "mewtwo",
+  "number": "10/102",
+  "set": "base set",
+  "group": "B2",
+  "price": "$24.09",
+  "item": "920313220943",
+  "title": "Mewtwo 10/102 Holo Rare Base Set Unlimited 1999 Pokemon TCG Vintage WOTC HP",
+  "angles": true
+ }
+}

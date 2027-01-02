@@ -1,0 +1,42 @@
+{
+ "key": "d0105-tf",
+ "style": "tf",
+ "beat": "make-money",
+ "hook": "90s card edition",
+ "hook_say": "True or false, old Pokemon card edition.",
+ "cards": [
+  {
+   "card": "snorlax-11-64-jungle-a9",
+   "bg": "park1",
+   "claim": "Snorlax weighs over 1,000 pounds",
+   "say": "Snorlax weighs over a thousand pounds.",
+   "answer": true,
+   "answer_say": "True. He needs a nap.",
+   "fact": "1,014 pounds"
+  },
+  {
+   "card": "moltres-12-62-fossil-b1",
+   "bg": "sunset1",
+   "claim": "Moltres weighs less than you think: under 100 pounds",
+   "say": "Moltres weighs under a hundred pounds.",
+   "answer": false,
+   "answer_say": "False. That is one heavy bird.",
+   "fact": "132 pounds"
+  },
+  {
+   "card": "poliwrath-13-102-base-set-a8",
+   "bg": "venice0",
+   "claim": "Poliwrath can outswim the best humans",
+   "say": "Poliwrath can outswim the best humans.",
+   "answer": true,
+   "answer_say": "True. He does the breaststroke.",
+   "fact": "front crawl and breaststroke"
+  },
+  {
+   "card": "mewtwo-10-102-base-set-a7",
+   "bg": "night1",
+   "claim": "Mewtwo is taller than Machamp",
+   "say": "Last one. Mewtwo is taller than Machamp. Comment it."
+  }
+ ]
+}

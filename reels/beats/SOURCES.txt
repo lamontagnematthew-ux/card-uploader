@@ -1,0 +1,18 @@
+All tracks CC0 (public domain), from github.com/SoundSafari/CC0-1.0-Music
+backbeat.mp3 = Backbeat
+beat-one.mp3 = Beat One
+beat-thee.mp3 = Beat Thee
+funkeriffic.mp3 = Funkeriffic
+funky-energy-loop.mp3 = Funky Energy Loop
+bouncing.mp3 = HoliznaCC0 - Bouncing
+broken-hustle.mp3 = HoliznaCC0 - Broken Hustle
+fresh-fit.mp3 = HoliznaCC0 - Fresh Fit
+good-vibes.mp3 = HoliznaCC0 - Good Vibes
+hooptie-with-the-windows-down.mp3 = HoliznaCC0 - Hooptie With The Windows Down
+keeping-cool.mp3 = HoliznaCC0 - Keeping Cool
+make-funk.mp3 = HoliznaCC0 - Make Funk
+make-money.mp3 = HoliznaCC0 - Make Money
+new-shoes.mp3 = HoliznaCC0 - New Shoes
+night-life.mp3 = HoliznaCC0 - Night Life
+when-you-see-me-now-inst.mp3 = HoliznaRAPS - When You See Me Now inst
+bouncy-gypsy-beats.mp3 = John Bartmann - Bouncy Gypsy Beats

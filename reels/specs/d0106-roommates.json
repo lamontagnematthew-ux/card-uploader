@@ -1,0 +1,49 @@
+{
+ "key": "d0106-roommates",
+ "style": "badge",
+ "beat": "hooptie-with-the-windows-down",
+ "hook": [
+  "old pokémon cards",
+  "as roommates"
+ ],
+ "hook_say": "Old Pokemon cards, as your roommates.",
+ "badge": "HOUSE RULES BROKEN",
+ "color": "#1f6f43",
+ "bg": "apartment0",
+ "foot": "tag your roommate",
+ "cards": [
+  {
+   "card": "gyarados-6-102-base-set-a1",
+   "name": "gyarados",
+   "bg": "apartment1",
+   "text": "screams at video games",
+   "say": "Gyarados. Screams at video games."
+  },
+  {
+   "card": "hypno-8-62-fossil-a6",
+   "name": "hypno",
+   "bg": "apartment0",
+   "text": "stands over your bed at 3 am",
+   "say": "Hypno. Stands over your bed, at three A M."
+  },
+  {
+   "card": "lapras-10-62-fossil-a4",
+   "name": "lapras",
+   "bg": "lobby0",
+   "text": "45 minute showers",
+   "say": "Lapras. Takes forty five minute showers."
+  },
+  {
+   "card": "wigglytuff-19-130-base-set-2-a1",
+   "name": "wigglytuff",
+   "bg": "apartment1",
+   "text": "karaoke on a tuesday",
+   "say": "Wigglytuff. Does karaoke, on a Tuesday."
+  }
+ ],
+ "end": [
+  "who are you",
+  "moving out?"
+ ],
+ "end_say": "So, who are you kicking out?"
+}
